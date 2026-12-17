@@ -19,7 +19,7 @@
 
   <properties>
     <java.version>17</java.version>
-    <stompjs.version>7.3.0</stompjs.version>
+    <stompjs.version>7.5.0</stompjs.version>
     <jacoco.version>0.8.16</jacoco.version>
     <spotless.version>3.12.0</spotless.version>
     <!-- Line coverage gate enforced by `mvn verify` -->
